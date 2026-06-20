@@ -1,0 +1,23 @@
+Scenario: Office hours and location question
+Call SID: CA1a68b501a47e128566c00044f13b74f6
+------------------------------------------------------------
+PATIENT (bot): Hi, quick question — what are your office hours?
+AGENT: This call may be recorded for quality and training purposes.
+PATIENT (bot): Oh sure, no problem. So, um, what are the office hours there?
+AGENT: Thanks for calling To The Point Ortho
+PATIENT (bot): Hi there! Yeah, I was wondering what your office hours are — and are you guys open on weekends at all?
+AGENT: We're open Monday through Friday. I'm not seeing weekend hours listed. If you want, I can help with anything else.
+PATIENT (bot): Okay, so no weekends, got it. Um, can you tell me where the office is located? Like what's the address?
+AGENT: Sure. The office is at Pivot Point Orthopaedic
+PATIENT (bot): Oh, is that the name of the practice? Do you have a street address for it?
+AGENT: 1234 Main Street, Los Angeles.
+PATIENT (bot): Great, okay, 1234 Main Street in LA. And, um, do I need a referral to come in as a new patient, or can I just call and make an appointment?
+AGENT: Visit Point Orthopedics is the practice name.
+PATIENT (bot): Oh okay, sorry about that. But do you know if I need a referral, or can I just schedule directly?
+AGENT: I'm not able to confirm referral rules from here. If you'd like, I can document that question for the clinic support team so they can follow-up.
+PATIENT (bot): Sure, that'd be great, yeah. Can you go ahead and note that down for me?
+AGENT: I'll document that for the clinic support team.
+PATIENT (bot): Perfect, thanks. And what's the best number for them to reach me at, or will they just call back on this number?
+AGENT: I'll connect you to our clinic support team. Please stay on the line. Connecting you to a representative. Please wait.
+PATIENT (bot): Oh okay, sure, I'll hold. Thanks!
+AGENT: Hello. You've reached the Pretty Good AI test line. Goodbye.

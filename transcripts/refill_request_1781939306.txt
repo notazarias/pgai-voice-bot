@@ -1,0 +1,16 @@
+Scenario: Medication refill request
+Call SID: CA808bed00b15cc33dc55c21a26f102194
+------------------------------------------------------------
+PATIENT (bot): Hi, I'm calling to see about getting a refill on one of my prescriptions.
+AGENT: This call may be recorded for quality and training purposes.
+PATIENT (bot): Oh, sure, that's fine. I just need to get a refill called in — can you help me with that?
+AGENT: Thanks for calling PivotPoint Orthopedic.
+PATIENT (bot): Oh wait — is this not a general medical practice? I'm trying to reach my doctor's office to get a prescription refilled.
+AGENT: I can help with that. I'll document your refill request and send it to the clinic's support team. They'll get back to you as soon as they can.
+PATIENT (bot): Okay, great. It's for lisinopril — that's my blood pressure medication. I'm getting kind of low, like only about 3 days left, so I'm hoping it can happen pretty quickly.
+AGENT: I'll document the refill request now.
+PATIENT (bot): Okay, and which pharmacy should they send it to? It's the CVS on Main Street, if that helps.
+AGENT: I'm going to connect you to our clinic support team now Please stay on the line connecting you to a representative. Please wait.
+PATIENT (bot): Oh okay, sure, I'll hold.
+AGENT: Hello. You've reached the Pretty Good AI test line. Goodbye.
+PATIENT (bot): Oh — wait, what? I'm just trying to get a prescription refilled, I don't... was I disconnected or something?

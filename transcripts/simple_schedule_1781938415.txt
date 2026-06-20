@@ -1,0 +1,14 @@
+Scenario: Simple appointment scheduling
+Call SID: CAa6272252f4f6d4b57c14ebe3066cc800
+------------------------------------------------------------
+PATIENT (bot): Hi, I'd like to schedule an appointment please, just a routine check-up.
+AGENT: This call may be recorded for quality and training purposes.
+PATIENT (bot): Oh, sure, that's fine. So yeah, I'm just looking to get a routine check-up scheduled sometime in the next couple weeks.
+AGENT: Thanks for calling To The Point Orthopaedics.
+PATIENT (bot): Oh, um, is this a general practice? I'm actually looking to schedule a routine check-up — like a physical. Did I call the right number?
+AGENT: We
+PATIENT (bot): We...? Sorry, I think you got cut off there. Can you say that again?
+AGENT: It sounds like you may have reached the wrong office. This line is for demo patient profile setup. Would you like to create a demo patient profile? I only need your first and last name.
+PATIENT (bot): Oh, uh, I think I must have dialed the wrong number then. No, I don't need a demo profile, I'm just trying to reach my doctor's office. Sorry about that, I'll try calling back on a different number. Thanks anyway!
+AGENT: You can scan the QR code at the booth to create a profile later. Have a big day.
+PATIENT (bot): Oh, okay, thanks! Sorry for the mix-up, have a good one!

@@ -1,0 +1,24 @@
+Scenario: Multiple requests in one call
+Call SID: CA7a6b73bf4d5c23dda830ee05bdc3abdb
+------------------------------------------------------------
+PATIENT (bot): Hi, I actually have a couple things — first I need to reschedule an appointment.
+AGENT: This call may be recorded for quality and training purposes.
+PATIENT (bot): Oh sure, that's fine. So yeah, I need to reschedule an appointment I have next Tuesday at 9am — is that something I can do through this line?
+AGENT: Thanks for calling PivotPoint Orthopedics, part of Pretty Good AI. I speaking with Jamie?
+PATIENT (bot): Uh, no, my name's not Jamie — it's Alex. Alex Chen. Am I still at the right place? I'm trying to reschedule an appointment.
+AGENT: Please provide your date of birth. Please provide your date of birth.
+PATIENT (bot): Sure, it's March 15th, 1978.
+AGENT: One moment while I check that.
+PATIENT (bot): Sure, take your time.
+AGENT: One check that.
+PATIENT (bot): Okay, no problem, I'll wait.
+AGENT: I have your name as Alex Chen, and your date of birth as 03/15/1950. Is that correct?
+PATIENT (bot): Hmm, the name's right but the birth year's off — it's 1978, not 1950.
+AGENT: I have your date of birth as 03/15/1930. Is that correct?
+PATIENT (bot): No, it's 1978 — March 15th, 1978. 7-8, not 30.
+AGENT: I have your date of birth as 03/15/1978. Is that correct?
+PATIENT (bot): Yes, that's correct!
+AGENT: Connecting you to a representative. Please wait.
+PATIENT (bot): Oh okay, sure, I'll hold.
+AGENT: Hello. You've reached the Pretty Good AI test line. Goodbye.
+PATIENT (bot): Oh wait, um — I still need to reschedule my appointment. Hello?

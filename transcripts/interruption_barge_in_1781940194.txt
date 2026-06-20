@@ -1,0 +1,38 @@
+Scenario: Edge case: interruption / barge-in
+Call SID: CA59f6d939a42e3fc711f69f130889d181
+------------------------------------------------------------
+PATIENT (bot): Hi, I'd like to book an appointment for sometime—wait, sorry, actually let me start over.
+AGENT: This call may be recorded for quality and training purposes.
+PATIENT (bot): Oh, okay, that's fine. Um, I'm calling to schedule an appointment with one of the doctors?
+AGENT: Thanks for calling Pivot Point Orthopaedics. Part of Pretty Good AI. Am I speaking with Jamie?
+PATIENT (bot): Uh, no, I don't think so — you might have the wrong person pulled up. My name's Alex, Alex Martinez.
+AGENT: Please tell me your date of birth.
+PATIENT (bot): Sure, it's uh, March 15th, 1985.
+AGENT: Please tell me your full name and date of birth.
+PATIENT (bot): It's Alex Martinez, and March 15th, 1985.
+AGENT: I have your name as Alex Martinez.
+PATIENT (bot): Yeah, that's right.
+AGENT: And your date of birth as 03/15/2009
+PATIENT (bot): Wait, no — that's not right. I was born in 1985, not 2009. March 15th, 1985.
+AGENT: Please tell me your date of birth.
+PATIENT (bot): March 15th, 1985.
+AGENT: I have your number as (424) 353-4526 and your date of birth as 03/15/1985. Is that correct?
+PATIENT (bot): The date of birth is right, yeah. But I'm not sure about that phone number — that doesn't sound like mine. Let me think... actually, hold on, can we just move forward? I mainly just need to schedule an appointment.
+AGENT: Please tell me your full name and date of birth.
+PATIENT (bot): It's Alex Martinez, March 15th, 1985. Um, we just went over this — can we move on to scheduling?
+AGENT: I can't proceed further right now, but I can make sure our clinics support team follows up with you.
+PATIENT (bot): Oh — why can't we proceed? Is something wrong with my account?
+AGENT: I can't see the details here, but I can make sure our clinic support team follows up with you.
+PATIENT (bot): Okay but I'm just trying to book an appointment — is there a number I can call directly or something? Like a way to do this without waiting for a callback?
+AGENT: I can't proceed further.
+PATIENT (bot): Okay, that's a little frustrating. Um, do you know roughly how long it'll take for someone to follow up with me?
+AGENT: I can make sure our clinic support team follows up as soon as possible.
+PATIENT (bot): Alright, I guess that works. Can you go ahead and have them reach out to me then? I'd like to get this appointment scheduled as soon as possible.
+AGENT: I can make sure our clinic support team follows up as soon as possible.
+PATIENT (bot): Okay, yeah, please do that. Thanks.
+AGENT: I'll connect you to our clinic support team. Please stay on the line.
+PATIENT (bot): Oh, great — yeah, I'll hold. Thank you.
+AGENT: Connecting you to a representative. Please wait.
+PATIENT (bot): Sure, no problem, I'll wait.
+AGENT: Hello. You've reached the Pretty Good AI test line. Goodbye.
+PATIENT (bot): Oh — um, okay. Bye, I guess.

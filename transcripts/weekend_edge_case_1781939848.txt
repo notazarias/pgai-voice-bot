@@ -1,0 +1,30 @@
+Scenario: Edge case: requesting an implausible time slot
+Call SID: CA2a6552a39d4b4ace42206a6d08029bc2
+------------------------------------------------------------
+PATIENT (bot): Hi, can I come in this Sunday at 10am for an appointment?
+AGENT: This call may be recorded for quality and training purposes.
+PATIENT (bot): Oh sure, that's fine. So, um, can I book an appointment for this Sunday at 10am?
+AGENT: Thanks for calling PivotPoint Orthopedic.
+PATIENT (bot): Oh hi, yeah — I was hoping to schedule an appointment for this Sunday at 10am. Is that available?
+AGENT: I can check that. First, what is your first name and last name so I can look things up?
+PATIENT (bot): Sure, it's Jamie Collins.
+AGENT: Let me check that for you.
+PATIENT (bot): Okay, thanks.
+AGENT: Your patient profile has been created successfully, and I have your date of birth as 07/2000 for demo purposes. How may I help you today?
+PATIENT (bot): Oh, okay. Um, yeah I was just trying to book an appointment for this Sunday at 10am — is that possible?
+AGENT: I can help with that. Is this for a general office visit, a follow-up, or something urgent?
+PATIENT (bot): It's just a general office visit.
+AGENT: We have openings Monday with doctor Zibinyu Lukas and doctor Kelly Noble. I do not see a Sunday 10AM slot. The closest opening is Monday at 10AM. You like the 10AM slot with doctor Zavigniew Lukovsky or doctor Kelly Noble?
+PATIENT (bot): Oh, so you're closed on Sundays? Okay, that makes sense. Um, let's go with Monday at 10am — either doctor works, but which one would you recommend?
+AGENT: Both are good options. Since you do not have a press
+PATIENT (bot): Sorry, it cut off — since I don't have a what?
+AGENT: I can book you with doctor Zdney Lukowski at 10AM on Monday. Would you like me to go ahead and book
+PATIENT (bot): Yeah, that works for me! So just to confirm — that's Monday at 10am with Dr. Lukowski?
+AGENT: since you do not
+PATIENT (bot): Sorry, you keep cutting out — I'm having a little trouble hearing you. Can you say that again?
+AGENT: You're all set. Your appointment is booked for Monday, June 22. At 10AM. Please bring your government issued photo ID and insurance card, plus a list of your current medications and any imaging disks if you have them.
+PATIENT (bot): Perfect, thank you! So that's Monday June 22nd at 10am — I'll make sure to bring my ID, insurance card, and my medication list. Thanks so much!
+AGENT: You're welcome. Your appointment is set for Monday, June 22 at 10AM.
+PATIENT (bot): Great, thanks again! Bye!
+AGENT: Bye.
+PATIENT (bot): Bye!

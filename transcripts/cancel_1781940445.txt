@@ -1,0 +1,22 @@
+Scenario: Canceling an appointment
+Call SID: CAaffa47ac57606f393108ccf378fa8c93
+------------------------------------------------------------
+PATIENT (bot): Hi, I need to cancel an appointment I have coming up.
+AGENT: This call may be recorded for quality and training purposes.
+PATIENT (bot): Oh, sure, that's fine. I just need to cancel an upcoming appointment.
+AGENT: Thanks for calling PivotPoint Orthopedics. Part of Pretty Good AI. I speaking with Jamie?
+PATIENT (bot): Oh, uh, no — it's James, James Carter. I need to cancel an appointment.
+AGENT: What is your date of birth?
+PATIENT (bot): July 22nd, 1985.
+AGENT: I have your name as James Carter, and your date of birth as 07/22/1985. Is that correct? Do you want to use the phone number to look up your record?
+PATIENT (bot): Yeah, that's correct. Sure, you can use my phone number if that helps.
+AGENT: Have your phone number as (424) 353-4526.
+PATIENT (bot): Yep, that sounds right.
+AGENT: And your date of birth as 07/22/1985. Is that correct?
+PATIENT (bot): Yes, that's correct.
+AGENT: I can connect you to our patient support team. However, I'm a pretty good AI and can do many of the things an operator can. You want to give me a try? I can connect you to our patient support team. However, I'm a pretty good AI and can do many of the things an operator can. You want to give me a try?
+PATIENT (bot): Sure, yeah, let's give it a try. I just need to cancel an appointment.
+AGENT: Connecting you to a representative. Please wait.
+PATIENT (bot): Oh okay, sure, I'll hold.
+AGENT: Hello. You've reached the Pretty Good AI test line. Goodbye.
+PATIENT (bot): Oh — wait, that's it? I didn't actually get to cancel my appointment. Hello?

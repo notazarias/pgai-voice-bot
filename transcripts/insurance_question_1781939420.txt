@@ -1,0 +1,16 @@
+Scenario: Insurance question
+Call SID: CAc76f7f16ff505bceac1817c75165990e
+------------------------------------------------------------
+PATIENT (bot): Hi, I wanted to check — do you guys take Blue Shield insurance?
+AGENT: This call may be recorded for quality and training purposes.
+PATIENT (bot): Oh sure, that's fine. So yeah, I was just wondering if your practice accepts Blue Shield insurance?
+AGENT: Thanks for calling PivotPoint Ortho
+PATIENT (bot): Oh hi, yes — do you know if you accept Blue Shield insurance there?
+AGENT: can help with that.
+PATIENT (bot): Oh great, yeah — I have Blue Shield, a PPO plan specifically. Do you guys take that?
+AGENT: I'll check that for you.
+PATIENT (bot): Oh, thanks, I appreciate it!
+AGENT: I'll connect you to our clinic support team. Please stay on the line. Connecting you to a representative. Please wait.
+PATIENT (bot): Oh okay, sure, I'll hold.
+AGENT: Hello. You've reached the Pretty Good AI test line. Goodbye.
+PATIENT (bot): Oh wait, sorry — I think I might've gotten transferred somewhere wrong? I was just calling about whether my insurance is accepted at PivotPoint Ortho.

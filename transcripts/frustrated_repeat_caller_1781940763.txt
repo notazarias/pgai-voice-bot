@@ -1,0 +1,24 @@
+Scenario: Edge case: caller frustrated by repetition / not being understood
+Call SID: CA213fe49cf9bf9b76035a17ea9d3cc2f6
+------------------------------------------------------------
+PATIENT (bot): Hi, I need to change the time of an appointment I have booked.
+AGENT: This call may be recorded for quality and training purposes.
+PATIENT (bot): Oh, sure, that's fine. So I'm looking to reschedule an appointment — can you help me with that?
+AGENT: Thanks for calling PivotPoint Orthopedics. Part of Pretty Good AI. Am I speaking with Jamie?
+PATIENT (bot): Uh, no, my name's not Jamie. I think you might have me mixed up with someone else. My name's Alex.
+AGENT: Please say your date
+PATIENT (bot): Oh, my date of birth? It's, uh, March 15th, 1985.
+AGENT: Let me get the missing last name, and then I'll check the record. What is your last name?
+PATIENT (bot): It's Henderson. Alex Henderson.
+AGENT: I have your name as Alex Henderson.
+PATIENT (bot): Yeah, that's right. So can you help me reschedule my appointment?
+AGENT: And your date of birth as 03/15/1985. Is that correct? I
+PATIENT (bot): Yes, that's correct. So I'd like to move my appointment to a different time — can we look into that?
+AGENT: I need your phone number on file to look up the appointment. Please tell me the number you have with us.
+PATIENT (bot): Sure, it's 555-204-7823.
+AGENT: I have your number as (555) 204-7823, and your date of birth is 03/15/1985. Is that correct?
+PATIENT (bot): Yes, that's all correct. So can we go ahead and look at rescheduling?
+AGENT: Connecting you to a representative. Please wait.
+PATIENT (bot): Oh, okay, sure. I'll hold.
+AGENT: Hello. You've reached the Pretty Good AI test line. Goodbye.
+PATIENT (bot): Wait, sorry — I didn't quite catch that. Was my call not connected properly? I was trying to reschedule an appointment with PivotPoint Orthopedics.

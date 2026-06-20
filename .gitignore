@@ -1,0 +1,8 @@
+venv/
+__pycache__/
+*.pyc
+.env
+.DS_Store
+
+# Recordings/transcripts ARE meant to be committed per the challenge
+# requirements (they're a required deliverable) — do not ignore those.

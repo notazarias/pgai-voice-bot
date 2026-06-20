@@ -1,0 +1,26 @@
+Scenario: Edge case: off-topic / confused caller
+Call SID: CA9a6ae46ce464c4bcea886ab51d66bc37
+------------------------------------------------------------
+PATIENT (bot): Oh, hi — is this the pharmacy? I might have the wrong number.
+AGENT: This call may be recorded for quality and training purposes.
+PATIENT (bot): Oh, okay, that's fine. But um, can you tell me what place I've reached? I wasn't sure if I dialed the right number.
+AGENT: Thanks for calling PivotPoint Orthopedics. Part of Pretty Good AI. Am I speaking with Jamie?
+PATIENT (bot): Oh, PivotPoint Orthopedics — okay, so this is a doctor's office? No, I'm not Jamie, I think you might have me mixed up with someone else.
+AGENT: You're at Pivot Point Orthopedics, an orthopedic clinic. We help with bone, joint, muscle, and physical therapy care. If you need, I could also help with appointments or general clinic questions.
+PATIENT (bot): Oh okay, that actually makes sense — I do see a doctor there. Um, I had a question about a prescription refill. Is that something you guys can help with?
+AGENT: One moment.
+PATIENT (bot): Sure, no problem, I'll hold.
+AGENT: Something's not right.
+PATIENT (bot): Oh — sorry, what do you mean? Is everything okay?
+AGENT: Something's not right.
+PATIENT (bot): Um, okay... are you still there? I'm just waiting to find out about a prescription refill.
+AGENT: Something's not right.
+PATIENT (bot): Hello? I'm not sure what's happening — is there someone else I can speak with about my prescription?
+AGENT: I can connect you to our patient support team. However, I'm a pretty good AI and can do many of the things an operator can. Wanna give me a try?
+PATIENT (bot): Oh, sure, yeah let's give it a try. So I just need a refill on a prescription — can you help me with that?
+AGENT: Connecting you to a representative.
+PATIENT (bot): Oh, okay, sure. I'll hold.
+AGENT: Please wait.
+PATIENT (bot): Yep, no problem, I'm here.
+AGENT: Hello. You've reached the Pretty Good AI test line. Goodbye.
+PATIENT (bot): Oh, wait — I'm sorry, I'm just a patient trying to get a prescription refill. Is there someone there who can help me with that before you go?
